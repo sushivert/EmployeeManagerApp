@@ -15,4 +15,8 @@
     <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="10.*" />
   </ItemGroup>
 
+      <ItemGroup>
+    <Compile Remove="EmployeeManagerApp.Tests\**" />
+  </ItemGroup>
+
 </Project>
